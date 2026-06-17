@@ -1,0 +1,68 @@
+.container{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:hsl(218, 23%, 16%);
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+
+.text-box-display{
+    background-color:hsl(217, 19%, 24%);
+    height: 300px;
+    width: 500px;
+    margin: 15% auto;
+    border-radius: 15px;
+}
+
+.advice-number{
+    color: hsl(150, 100%, 66%);
+    font-size: 14px;
+    text-align: center;
+    padding-top: 30px;
+    
+}
+
+.advice-text{
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 28px;
+    padding-left: 20px;
+    padding-right: 20px;
+    line-height: 1.5;
+}
+
+.text-box-display img{
+    align-content: center;
+    align-content: center;
+    align-self: center;
+}
+.pattern-divider-img{
+    margin-left:28px;
+}
+
+
+.icon-dice-img{
+    display:flex;
+    align-items: center;
+    /* position: relative; */
+}
+
+.icon-dice-img img{
+    margin-left:48%;
+    margin-top:40px;
+    position:fixed;
+}
+.circle{
+    
+    background-color:hsl(150, 100%, 66%);
+    border-radius:50%;
+    width:30px;
+    height:30px;
+    position:absolute;
+    margin-left:45%;
+    margin-top: 40px;
+}

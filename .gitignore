@@ -1,0 +1,19 @@
+# Ignore everything
+*
+
+
+# Allow folders so Git can look inside them
+!*/
+
+# Allow these files
+!index.html
+!css/style.css
+!js/script.js
+!images/favicon-32x32.png
+!images/pattern-divider-desktop.svg
+!images/pattern-divider-mobile.svg
+!images/icon-dice.svg
+
+
+# Keep the .gitignore file itself
+!.gitignore
