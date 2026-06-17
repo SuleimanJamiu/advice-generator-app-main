@@ -17,18 +17,18 @@
     border-radius: 15px;
 }
 
-.advice-number{
+#advice-id{
     color: hsl(150, 100%, 66%);
     font-size: 14px;
     text-align: center;
-    padding-top: 30px;
+    padding-top: 20px;
     
 }
 
-.advice-text{
+#advice-text{
     color: white;
     text-align: center;
-    padding-top: 20px;
+    padding-top: 10px;
     font-size: 28px;
     padding-left: 20px;
     padding-right: 20px;
@@ -45,24 +45,18 @@
 }
 
 
-.icon-dice-img{
-    display:flex;
-    align-items: center;
-    /* position: relative; */
+#dice-btn img{
+    margin-left:10%;
+    margin-top:2px;
 }
 
-.icon-dice-img img{
-    margin-left:48%;
-    margin-top:40px;
-    position:fixed;
-}
-.circle{
-    
+#dice-btn{
     background-color:hsl(150, 100%, 66%);
     border-radius:50%;
     width:30px;
     height:30px;
     position:absolute;
-    margin-left:45%;
+    margin-left:19%;
+    align-items: baseline;
     margin-top: 40px;
 }
