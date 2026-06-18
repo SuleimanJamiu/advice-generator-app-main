@@ -1,62 +1,114 @@
-.container{
-    margin: 0px;
-    padding: 0px;
+* {
     box-sizing: border-box;
-    background-color:hsl(218, 23%, 16%);
-    font-family: "Bai Jamjuree", sans-serif;
-    font-weight: 200;
-    font-style: normal;
+    margin: 0;
+    padding: 0;
 }
 
+body.container {
+    background-color: hsl(218, 23%, 16%);
+    font-family: 'Manrope', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
 
-.text-box-display{
-    background-color:hsl(217, 19%, 24%);
-    height: 300px;
-    width: 500px;
-    margin: 15% auto;
+.text-box-display {
+    background-color: hsl(217, 19%, 24%);
+    width: 100%;
+    max-width: 540px; /* Perfect desktop width */
+    padding: 40px 40px 64px 40px; /* Extra bottom padding to clear the dice */
     border-radius: 15px;
+    position: relative; /* Crucial: This anchors the absolute dice button */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-#advice-id{
+#advice-id {
     color: hsl(150, 100%, 66%);
-    font-size: 14px;
-    text-align: center;
-    padding-top: 20px;
-    
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
 }
 
-#advice-text{
-    color: white;
-    text-align: center;
-    padding-top: 10px;
+#advice-text {
+    color: hsl(193, 38%, 86%);
     font-size: 28px;
-    padding-left: 20px;
-    padding-right: 20px;
-    line-height: 1.5;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 24px;
 }
 
-.text-box-display img{
-    align-content: center;
-    align-content: center;
-    align-self: center;
-}
-.pattern-divider-img{
-    margin-left:28px;
+.pattern-divider-img {
+    width: 100%;
+    margin-bottom: 8px;
 }
 
-
-#dice-btn img{
-    margin-left:10%;
-    margin-top:2px;
+.pattern-divider-img img {
+    width: 100%;
+    height: auto;
 }
 
-#dice-btn{
-    background-color:hsl(150, 100%, 66%);
-    border-radius:50%;
-    width:30px;
-    height:30px;
-    position:absolute;
-    margin-left:19%;
-    align-items: baseline;
-    margin-top: 40px;
+#dice-btn {
+    background-color: hsl(150, 100%, 66%);
+    border-radius: 50%;
+    width: 64px;
+    height: 64px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    position: absolute;
+    bottom: -32px; /* Pulls exactly half of the button height below the card boundary */
+    left: 50%;
+    transform: translateX(-50%);
+    
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#dice-btn:hover {
+    box-shadow: 0px 0px 40px hsl(150, 100%, 66%);
+    transform: translateX(-50%) rotate(180deg); /* Adds a smooth dice spin */
+}
+
+.attribution {
+    margin-top: 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.attribution p {
+    text-align: center;
+    margin: 0;
+    color: white;
+    font-family: 'Manrope', sans-serif;
+}
+
+.attribution a {
+    color: white;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 500px) {
+    .text-box-display {
+        padding: 40px 24px 64px 24px; /* Less side padding on small screens */
+    }
+
+    #advice-text {
+        font-size: 24px; /* Shrinks text size slightly so long text fits perfectly */
+    }
+
+    .attribution p{
+        margin-left: -395px;
+    }
 }
